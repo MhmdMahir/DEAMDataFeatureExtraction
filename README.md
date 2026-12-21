@@ -293,3 +293,9 @@ For the original dataset, annotations, audio, features, and complete terms of us
 ## Author
 **Mohamed Mahir**
 > Project: Song Recommendation System Based on User Emotion
+
+## Beginner documentation
+
+- [Project overview and architecture](docs/01-project-overview.md)
+- [Windows installation and configuration](docs/02-installation-guide.md)
+- [Usage, testing, troubleshooting and recovery](docs/03-usage-testing-recovery.md)
